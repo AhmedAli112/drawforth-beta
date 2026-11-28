@@ -1,5 +1,5 @@
 {
-  "version": "0.60.0",
+  "version": "0.61.0",
   "url": "",
-  "notes": "One canvas with a Smooth or Paper texture surface, Photoshop-style brush angles, crisp calligraphy ink, Drawforth and Classic brush libraries with a new Arabic Calligraphy set, and a cleaner Procreate-style studio"
+  "notes": "Your adjustment layers, layer effects, gradients, guides and quick brushes merged in; calligraphy and inking ink no longer darkens where strokes overlap; Procreate-style moving: pinned corners, tap to nudge, pinch inside the box, live size readout"
 }
