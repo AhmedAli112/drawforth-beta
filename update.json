@@ -1,5 +1,5 @@
 {
-  "version": "0.61.0",
+  "version": "0.61.1",
   "url": "",
-  "notes": "Your adjustment layers, layer effects, gradients, guides and quick brushes merged in; calligraphy and inking ink no longer darkens where strokes overlap; Procreate-style moving: pinned corners, tap to nudge, pinch inside the box, live size readout"
+  "notes": "Pen pressure check for tablets with Windows Ink off, pen upper button pans the canvas, quick brushes show their stroke"
 }
