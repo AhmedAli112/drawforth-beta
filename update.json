@@ -1,5 +1,5 @@
 {
-  "version": "0.61.1",
+  "version": "0.62.0",
   "url": "",
-  "notes": "Pen pressure check for tablets with Windows Ink off, pen upper button pans the canvas, quick brushes show their stroke"
+  "notes": "Your newest edits merged; curve editing no longer spikes; reed nibs keep their width with a light hand and tarwees works; ColorDrop never blocks drawing; finer graphite and crayon grain"
 }
