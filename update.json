@@ -1,5 +1,5 @@
 {
-  "version": "0.64.0",
+  "version": "0.64.1",
   "url": "",
-  "notes": "One-stroke painting: a new double-loaded flat brush paints two-tone petals and leaves in one stroke (it uses your colour and your previous colour), plus a Stipple Bristle brush for speckled two-tone flower centres."
+  "notes": "One-stroke painting, rebuilt: the double-loaded brush now paints smooth, clean two-tone petals and leaves (your colour plus your previous colour), and Stipple Bristle places neat shaded beads for flower centres."
 }
