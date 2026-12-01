@@ -1,5 +1,5 @@
 {
-  "version": "0.62.0",
+  "version": "0.62.1",
   "url": "",
-  "notes": "Your newest edits merged; curve editing no longer spikes; reed nibs keep their width with a light hand and tarwees works; ColorDrop never blocks drawing; finer graphite and crayon grain"
+  "notes": "Watercolour closer to Procreate: no white outline, keeps its shape, darker drying rim; crisp edges when zoomed in; steadier pen tilt; safer time-lapse replay"
 }
