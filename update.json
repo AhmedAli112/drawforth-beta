@@ -1,5 +1,5 @@
 {
-  "version": "0.65.0",
+  "version": "0.66.0",
   "url": "",
-  "notes": "A new paint engine built on Procreate's model: bristle-print shapes, grain that glides or rolls, and wet mix (charge, dilution, pull, grade). New brushes: One-Stroke Double Load, Gouache Flat Pro, Oil Blender and Dry Brush Flat."
+  "notes": "Imported Procreate brushes rebuilt and checked against Procreate's own previews (spacing, stacking, grain, dual brushes), plus wet mix: colours mix as pigment (blue + yellow = green) and wet brushes drag the colours they cross."
 }
